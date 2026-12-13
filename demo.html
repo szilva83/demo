@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>Szlaukó Róbert – Klímaszerelő | Budapest és Pest megye</title>
+  <meta name="description" content="Szlaukó Róbert klímaszerelő bemutatkozása: lakossági hűtés–fűtés, telepítés, zsákos tisztítás, karbantartás és áthelyezés Budapesten és Pest megyében." />
+  <link rel="canonical" href="https://szlaukorobi.hu/" />
+  <link rel="icon" type="image/png" href="https://szlaukorobi.hu/wp-content/uploads/2025/01/airvana-favicion.png" />
+
+  <style>
+    :root {
+      color-scheme: only light;
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #fcfbf8;
+      --ink: #172724;
+      --muted: #4b5d58;
+      --brand: #1b3f39;
+      --brand-hover: #132e29;
+      --accent: #c46a2b;
+      --accent-soft: rgba(196, 106, 43, 0.14);
+      --border: rgba(23, 39, 36, 0.14);
+      --shadow-rest: 0 8px 24px rgba(23, 39, 36, 0.06);
+      --shadow-pop: 0 16px 34px rgba(23, 39, 36, 0.13), 4px 5px 0 rgba(196, 106, 43, 0.24);
+      --font-body: "Liberation Sans", Arial, Helvetica, sans-serif;
+      --font-heading: Georgia, "Times New Roman", serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      color-scheme: only light;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color-scheme: only light;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 88% 8%, rgba(196, 106, 43, 0.08), transparent 36%);
+      padding: 1rem 1rem 5.5rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--brand);
+      color: #ffffff;
+      padding: 0.6rem 1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Fejléc / navigáció */
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 0.75rem 1.25rem;
+      margin-bottom: 1.4rem;
+      box-shadow: var(--shadow-rest);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--brand);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .brand-link img {
+      height: 32px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .nav-list a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 0.25rem 0.45rem;
+      border-radius: 999px;
+      transition: color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus-visible {
+      color: var(--brand);
+      background: var(--accent-soft);
+    }
+
+    /* Kiugró dinamikus kártya */
+    .pop-surface {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow-rest);
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+
+    .pop-surface:hover,
+    .pop-surface:focus-within,
+    .pop-surface:active {
+      transform: translate(-2px, -3px);
+      background: var(--surface-soft);
+      border-color: rgba(196, 106, 43, 0.55);
+      box-shadow: var(--shadow-pop);
+    }
+
+    /* Fő bemutatkozó blokk */
+    .hero {
+      padding: 1.75rem;
+      margin-bottom: 1.65rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.8rem;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      color: var(--brand);
+      line-height: 1.22;
+    }
+
+    h1 {
+      font-size: clamp(1.7rem, 3.8vw, 2.35rem);
+      margin-bottom: 0.8rem;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      border: 2px solid var(--brand);
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible,
+    .btn-primary:active {
+      background: #a8561e;
+      border-color: #a8561e;
+      transform: translate(-2px, -2px);
+      box-shadow: 3px 4px 0 rgba(23, 39, 36, 0.22);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--brand);
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus-visible,
+    .btn-outline:active {
+      background: var(--brand);
+      color: #ffffff;
+      transform: translate(-2px, -2px);
+      box-shadow: 3px 4px 0 rgba(196, 106, 43, 0.28);
+    }
+
+    .hero-photo {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .pop-surface:hover .hero-photo img {
+      transform: scale(1.03);
+    }
+
+    /* Bemutatkozás */
+    section {
+      margin-bottom: 1.65rem;
+    }
+
+    .section-heading {
+      font-size: 1.38rem;
+      margin-bottom: 0.9rem;
+      padding-left: 0.2rem;
+    }
+
+    .intro-card {
+      padding: 1.65rem;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .intro-photo {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+    }
+
+    .intro-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .intro-card p {
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .intro-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Közvetlen kapcsolat */
+    .contact-card {
+      padding: 1.65rem 1.75rem;
+      display: grid;
+      grid-template-columns: 1.35fr auto;
+      gap: 1.25rem 1.75rem;
+      align-items: center;
+    }
+
+    .contact-intro {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .contact-details {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.65rem 1rem;
+    }
+
+    .contact-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 0.65rem 0.85rem;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-value {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a.contact-value:hover,
+    a.contact-value:focus-visible {
+      color: var(--brand);
+      text-decoration: underline;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      min-width: 195px;
+    }
+
+    /* Lábléc partnerekkel + nagyobb logókkal */
+    footer {
+      margin-top: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 1.65rem;
+      box-shadow: var(--shadow-rest);
+    }
+
+    .partners-block h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .partners-grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.95rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .partner-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 0.9rem 0.95rem 1rem;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+    }
+
+    .partner-card:hover,
+    .partner-card:focus-visible {
+      transform: translate(-2px, -3px);
+      background: #ffffff;
+      border-color: rgba(196, 106, 43, 0.55);
+      box-shadow: 0 10px 22px rgba(23, 39, 36, 0.1), 3px 4px 0 rgba(196, 106, 43, 0.2);
+    }
+
+    .partner-logo-wrap {
+      width: 100%;
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid rgba(23, 39, 36, 0.12);
+      border-radius: 14px;
+      padding: 0.5rem 0.65rem;
+      overflow: hidden;
+    }
+
+    .partner-logo-wrap img {
+      max-height: 66px;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .partner-card strong {
+      color: var(--brand);
+      font-size: 0.98rem;
+      line-height: 1.25;
+    }
+
+    .partner-card span:last-child {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-bar {
+      padding-top: 1.05rem;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.95rem;
+    }
+
+    .footer-bar a,
+    .cookie-trigger {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 700;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .footer-bar a:hover,
+    .footer-bar a:focus-visible,
+    .cookie-trigger:hover,
+    .cookie-trigger:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Visszafogott süti-sáv alulról */
+    .cookie-banner {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 900;
+      padding: 0.75rem 1rem;
+      background: rgba(246, 244, 239, 0.96);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 24px rgba(23, 39, 36, 0.12);
+    }
+
+    .cookie-banner[hidden] {
+      display: none;
+    }
+
+    .cookie-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .cookie-inner strong {
+      color: var(--ink);
+    }
+
+    .cookie-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      padding: 0.45rem 0.95rem;
+      font-size: 0.84rem;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 780px) {
+      .hero,
+      .intro-card,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        min-width: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .skip-link,
+      .cta-group,
+      .nav-list,
+      .cookie-banner,
+      .cookie-trigger {
+        display: none;
+      }
+
+      .pop-surface,
+      .site-header,
+      footer {
+        box-shadow: none;
+        border-color: #cccccc;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ugrás a tartalomra</a>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="brand-link" href="#top">
+        <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/szlauko-logo.png" alt="Szlaukó Róbert logó" />
+        <span>Szlaukó Róbert</span>
+      </a>
+      <nav aria-label="Fő navigáció">
+        <ul class="nav-list">
+          <li><a href="#bemutatkozas">Bemutatkozás</a></li>
+          <li><a href="#kapcsolat">Kapcsolat</a></li>
+          <li><a href="#partnerek">Partnerek</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <div class="pop-surface hero" id="top">
+        <div>
+          <span class="pill">Budapest és Pest megye</span>
+          <h1>Szlaukó Róbert – Klímaszerelő</h1>
+          <p class="lead">
+            Hűtés és fűtés lakásokba, családi házakba. Telepítés, zsákos klímatisztítás, karbantartás és készülék-áthelyezés – sallangmentesen, közvetlen egyeztetéssel.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="tel:+36204007025">Hívás: +36 20 400 7025</a>
+            <a class="btn btn-outline" href="mailto:info@szlaukorobi.hu">Írj e-mailt</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/robi1.jpg" alt="Szlaukó Róbert klímaszerelő munka közben" />
+        </div>
+      </div>
+
+      <section id="bemutatkozas" aria-labelledby="bemutatkozas-cim">
+        <h2 class="section-heading" id="bemutatkozas-cim">Ki vagyok és mivel foglalkozom</h2>
+        <div class="pop-surface intro-card">
+          <div class="intro-photo">
+            <img src="https://szlaukorobi.hu/wp-content/uploads/2025/02/airvana-about-1.jpg" alt="Otthoni klímatechnikai kivitelezés" />
+          </div>
+          <div>
+            <p>
+              Szlaukó Róbert vagyok, klímaszerelő. Budapesten és Pest megyében segítek lakások és családi házak hűtésének és fűtésének kialakításában, a berendezések zsákos tisztításában, éves karbantartásában és szükség esetén az áthelyezésében.
+            </p>
+            <p>
+              Fontos számomra a tiszta munkakörnyezet, a halk és megbízható működés, valamint az, hogy ne kelljen felesleges köröket futni: egyenesen, érthetően egyeztetünk, és a megbeszéltek szerint végzem el a munkát.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="kapcsolat" aria-labelledby="kapcsolat-cim">
+        <h2 class="section-heading" id="kapcsolat-cim">Közvetlen kapcsolat</h2>
+        <div class="pop-surface contact-card">
+          <div>
+            <p class="contact-intro">
+              Időpont-egyeztetéshez vagy kérdés esetén hívj közvetlenül, vagy írj röviden e-mailben.
+            </p>
+            <ul class="contact-details">
+              <li class="contact-item">
+                <span class="contact-label">Telefon</span>
+                <a class="contact-value" href="tel:+36204007025">+36 20 400 7025</a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">E-mail</span>
+                <a class="contact-value" href="mailto:info@szlaukorobi.hu">info@szlaukorobi.hu</a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Munkaterület</span>
+                <span class="contact-value">Budapest és Pest megye</span>
+              </li>
+            </ul>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+36204007025">Hívás most</a>
+            <a class="btn btn-outline" href="mailto:info@szlaukorobi.hu">E-mail küldése</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="partnerek">
+      <div class="partners-block">
+        <h2>Partnerek</h2>
+        <ul class="partners-grid">
+          <li>
+            <a class="partner-card" href="https://www.cascadeklima.hu/" target="_blank" rel="noopener noreferrer">
+              <span class="partner-logo-wrap">
+                <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/cascade_logo_ok.jpg" alt="Cascade Klíma logó" />
+              </span>
+              <strong>Cascade Klíma</strong>
+              <span>megbízható partner</span>
+            </a>
+          </li>
+          <li>
+            <a class="partner-card" href="https://www.friotech.hu/" target="_blank" rel="noopener noreferrer">
+              <span class="partner-logo-wrap">
+                <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/friologo_ok2.jpg" alt="Friotech Kft. logó" />
+              </span>
+              <strong>Friotech Kft.</strong>
+              <span>megbízható partner</span>
+            </a>
+          </li>
+          <li>
+            <a class="partner-card" href="https://www.klimafutar.hu/" target="_blank" rel="noopener noreferrer">
+              <span class="partner-logo-wrap">
+                <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/klimafutar_logo_ok.jpg" alt="Klímafutár logó" />
+              </span>
+              <strong>Klímafutár</strong>
+              <span>megbízható partner</span>
+            </a>
+          </li>
+          <li>
+            <a class="partner-card" href="https://legkondivarazs.hu/" target="_blank" rel="noopener noreferrer">
+              <span class="partner-logo-wrap">
+                <img src="https://szlaukorobi.hu/wp-content/uploads/2025/09/legkondivarazs_logo_ok.jpg" alt="Légkondivarázs logó" />
+              </span>
+              <strong>Légkondivarázs</strong>
+              <span>megbízható partner</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bar">
+        <span>© 2026 Szlaukó Róbert – Klímaszerelő · Készítette: <a href="https://codeandtablestudio.com/">Code &amp; Table Studio</a></span>
+        <div class="legal-links">
+          <a href="/impresszum/">Impresszum</a>
+          <a href="/adatkezelesi-tajekoztato/">Adatvédelmi tájékoztató</a>
+          <button type="button" class="cookie-trigger" id="openCookieBanner">Sütibeállítások</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Sütitájékoztató" hidden>
+    <div class="cookie-inner">
+      <span>
+        <strong>Sütik:</strong> Az oldal alapvető működéshez szükséges beállításokat és a választásodat menti el.
+      </span>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="cookieEssential">Csak szükséges</button>
+        <button type="button" class="btn btn-primary btn-sm" id="cookieAccept">Elfogadom</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "szlaukorobi_cookie_consent";
+      const banner = document.getElementById("cookieBanner");
+      const openBtn = document.getElementById("openCookieBanner");
+      const acceptBtn = document.getElementById("cookieAccept");
+      const essentialBtn = document.getElementById("cookieEssential");
+
+      function saveChoice(value) {
+        try {
+          localStorage.setItem(STORAGE_KEY, value);
+        } catch (_) {}
+        banner.hidden = true;
+      }
+
+      try {
+        if (!localStorage.getItem(STORAGE_KEY)) {
+          banner.hidden = false;
+        }
+      } catch (_) {
+        banner.hidden = false;
+      }
+
+      acceptBtn.addEventListener("click", function () {
+        saveChoice("all");
+      });
+
+      essentialBtn.addEventListener("click", function () {
+        saveChoice("essential");
+      });
+
+      openBtn.addEventListener("click", function () {
+        banner.hidden = false;
+      });
+    })();
+  </script>
+</body>
+</html>
